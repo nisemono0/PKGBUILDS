@@ -1,6 +1,6 @@
 _pkgname=AniTrack
 pkgname=anitrack
-pkgver=2.6.0
+pkgver=3.0.0
 pkgrel=1
 pkgdesc='Program to track and sync watched anime with AniList'
 arch=('x86_64')
@@ -13,6 +13,7 @@ provides=("anitrack")
 makedepends=('cmake' 'make' 'git' 'qt6-base')
 optdepends=(
     'mpv-mpris: For mpv video detection'
+    'dunst: For notifications (any notification server will work)'
 )
 source=("git+${url}#tag=v${pkgver}")
 sha256sums=('SKIP')
