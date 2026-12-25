@@ -1,6 +1,6 @@
 _pkgname=ReLib
 pkgname=relib-git
-pkgver=r141.35fdfc3
+pkgver=r146.28b43a3
 pkgrel=1
 pkgdesc='My local library view/search program'
 arch=('x86_64')

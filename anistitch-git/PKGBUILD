@@ -1,6 +1,6 @@
 _pkgname=AniStitch
 pkgname=anistitch-git
-pkgver=r103.72c05b1
+pkgver=r107.718e48c
 pkgrel=1
 pkgdesc='Program to stitch images from anime together'
 arch=('x86_64')
