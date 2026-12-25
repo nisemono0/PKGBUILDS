@@ -1,13 +1,13 @@
 _pyname=fast-colorthief
 pkgname=python-fast-colorthief-nise
 pkgver=0.0.5
-pkgrel=1
+pkgrel=2
 pkgdesc='Selection of most dominant colors in image using Modified Median Cut Quantization'
 arch=(x86_64)
 url='https://github.com/bedapisl/fast-colorthief'
 license=(MIT)
 depends=(
-  gcc-libs
+  libgcc
   glibc
   python
   python-numpy
